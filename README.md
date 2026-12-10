@@ -1,8 +1,12 @@
 # Tool Library Dashboard
 
+> **This is not Georgia Tech course work.** It is a scrubbed, separate version of a team project from CS 6400, Database Systems Concepts and Design (Georgia Tech M.S. Analytics, Fall 2026). To follow the course's policies, the original project code is private and not posted anywhere.
+>
+> I made this version afterward with AI help. It solves a different problem with all-new code. It contains none of the course's code, data, schema, assignment text or starter template. Please don't use it as an answer to any Georgia Tech assignment.
+
 A PHP and MySQL web app for a neighborhood tool library. Staff check tools out to members, mark them returned, log repairs and add donated tools. Managers also get two reports.
 
-> **Where this comes from.** This is adapted from a team project in CS 6400, Database Systems Concepts and Design, in my Georgia Tech M.S. Analytics program (Fall 2026). The course project had a different domain, and its code stays private under the course's rules. I used AI to turn that project into this new one: same process (requirements, ER diagram, mapping to tables, SQL, then a PHP front end), different problem, all-new code. None of the course code is in this repo.
+It follows the same process the course teaches (requirements, ER diagram, mapping to tables, SQL, then a PHP front end), applied to a new problem.
 
 > **No live site yet.** The app needs PHP and MySQL hosting, which isn't set up. The screenshots below come from the app running locally with the sample data in `schema.sql`, and the Run it section shows how to start it yourself.
 
