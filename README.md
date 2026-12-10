@@ -2,7 +2,9 @@
 
 A PHP and MySQL web app for a neighborhood tool library. Staff check tools out to members, mark them returned, log repairs and add donated tools. Managers also get two reports.
 
-> **Where this comes from.** I adapted this from a team project in CS 6400, Database Systems Concepts and Design, in my Georgia Tech master's program (Fall 2026). The course project had a different domain, and its code stays private under the course's rules. This repo follows the same process (requirements, ER diagram, mapping to tables, SQL, then a PHP front end) on a new problem, and I wrote all of the code fresh for it.
+> **Where this comes from.** This is adapted from a team project in CS 6400, Database Systems Concepts and Design, in my Georgia Tech M.S. Analytics program (Fall 2026). The course project had a different domain, and its code stays private under the course's rules. I used AI to turn that project into this new one: same process (requirements, ER diagram, mapping to tables, SQL, then a PHP front end), different problem, all-new code. None of the course code is in this repo.
+
+> **No live site yet.** The app needs PHP and MySQL hosting, which isn't set up. The screenshots below come from the app running locally with the sample data in `schema.sql`, and the Run it section shows how to start it yourself.
 
 Plain PHP 8 (PDO with prepared statements) and MySQL 8. No framework.
 
